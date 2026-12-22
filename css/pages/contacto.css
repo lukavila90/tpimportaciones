@@ -1,0 +1,27 @@
+.contacto-header{
+    text-align: center;
+}
+
+.contacto-contenedor{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    max-width: 1100px;
+    gap: 2.5rem;
+    margin: 4rem;
+    background-color: var(--color-surface);
+    border: 2px solid rgba(226, 236, 248, 0.1);
+    border-radius: 4px;
+    
+}
+
+.contacto-info{
+    padding: 2rem;
+    border-right: 2px solid rgba(226, 236, 248, 0.1);
+    
+}
+
+.contacto-info h3{
+    text-align: center;
+    font-size: 2rem;
+}

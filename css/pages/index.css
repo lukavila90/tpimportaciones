@@ -1,0 +1,22 @@
+.hero{
+    width: 100%;
+    min-height: 75vh;
+    background-image:  url(/assets/img/img-hero.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.hero-contenido{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items:center;
+    top: 25vh;
+}
+.hero-contenido p{
+    max-width: 50vh;
+    text-align: center;
+}
