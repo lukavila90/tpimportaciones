@@ -86,3 +86,18 @@
 .form-grupo textarea {
   resize: vertical;
 }
+
+/* =========================================
+   RESPONSIVE (Tablets y Celulares)
+   ========================================= */
+@media (max-width: 1024px){
+    .contacto-contenedor{
+        grid-template-columns: 1fr 1.5fr;
+    }
+}
+
+@media (max-width: 850px){
+    .contacto-contenedor{
+        grid-template-columns: 1fr;
+    }
+}
