@@ -72,7 +72,7 @@
     background-color: var(--color-bg);
     border:1px solid rgba(226, 236, 248, 0.2) ;
     border-radius: 8px;
-    color: var(textarea);
+    color: var(--color-text);
     font-size: 0.9rem;
     outline: none;
 
