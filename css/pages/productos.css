@@ -1,41 +1,43 @@
-.productos-seccion{
+.productos-seccion {
     padding: 4rem 8%;
-
 }
 
-.productos-header{
+.productos-header {
     text-align: center;
     margin-bottom: 3rem;
 }
-.productos-header h1{
-    font-size: 4rem;
-}
-.productos-header p{
-    font-size: 1.5rem;
+
+.productos-header h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
 }
 
-.productos-grid{
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+.productos-header p {
+    font-size: 1.15rem;
+    color: var(--color-text-muted);
+}
+
+.productos-grid {
+    display: flex;
+    flex-wrap: wrap;
     gap: 1.75rem;
 }
 
-.producto-card{
-    background-color: #020b3e;
-    border: 1px solid rgba(226, 236, 248, 0.05);
+.producto-card {
+    flex: 1 1 calc(25% - 1.75rem);
+    min-width: 230px;
+    background-color: var(--color-bg);
+    border: 1px solid rgba(226, 236, 248, 0.1);
     border-radius: 14px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    transition: transform 0.25s ease, border-color 0.25s ease;
-
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .producto-card:hover {
-    border-color: #00D2FF;
-    transform: scale(1.01);
+    border-color: var(--color-accent);
+    transform: translateY(-4px);
     box-shadow: 0 0 20px rgba(0, 210, 255, 0.25);
-
 }
 
 .producto-img-box {
@@ -44,56 +46,70 @@
     background-color: #FFFFFF;
     padding: 0.75rem;
     overflow: hidden;
-
 }
 
-.producto-img-box img{
+.producto-img-box img {
     width: 100%;
     height: 100%;
-    background-color: #FFFFFF;
     object-fit: contain;
     display: block;
-
 }
 
 .producto-info {
-    gap: 1rem
-}
-
-.producto-info p{
-    padding: 6px;
-    justify-content: space-between;
-}
-
-.producto-categoria{
-    padding: 6px;
-    font-size: 1rem;
-}
-
-.producto-footer{
-    border-top: 3px solid rgba(226, 236, 248, 0.1);
-    padding-top: 4px;
-    margin-top: auto;
-    padding-bottom: 1rem;
+    padding: 1.25rem;
     display: flex;
-    justify-content: space-evenly;
-    align-items: center;    
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
 }
-.producto-precio{
-    font-size: 2rem;
+
+.producto-categoria {
+    color: var(--color-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.producto-info h3 {
+    font-size: 1.15rem;
+}
+
+.producto-info p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    line-height: 1.45;
+}
+
+.producto-footer {
+    border-top: 1px solid rgba(226, 236, 248, 0.1);
+    padding: 1rem 1.25rem;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.producto-precio {
+    font-size: 1.35rem;
+    font-weight: 700;
 }
 
 /* =========================================
    RESPONSIVE (Tablets y Celulares)
    ========================================= */
 @media (max-width: 1024px) {
-    .productos-grid{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .producto-card {
+        flex: 1 1 calc(50% - 1.75rem);
     }
 }
 
-@media (max-width: 850px){
-    .productos-grid{
-        grid-template-columns: 1fr;
+@media (max-width: 600px) {
+    .productos-seccion {
+        padding: 2.5rem 5%;
+    }
+
+    .producto-card {
+        flex: 1 1 100%;
     }
 }

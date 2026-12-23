@@ -24,7 +24,7 @@
     </header>
 
     <!-- Sección del Formulario -->
-    <main class="contacto-seccion">
+       <main class="contacto-seccion">
         <div class="contacto-header">
             <h1>Contactanos</h1>
             <p>¿Tenés dudas sobre algún producto o querés consultar precios mayoristas? Escribinos.</p>
@@ -36,23 +36,23 @@
                 <h3>Información de Contacto</h3>
                 <p>Respondemos tus consultas a la brevedad por cualquiera de nuestros canales.</p>
                     
-                <a href="#"><i  aria-label="WhatsApp" class="fa-brands fa-whatsapp"></i> +54 9 11 1234-5678</a>
-
-                <a href="#"> <i aria-label="correo electrónico" class="fa-solid fa-envelope"></i> ventas@tpimportaciones.com</a>
-
-                <span><i aria-label="horario de atencion" class="fa-solid fa-clock"></i> Lunes a Viernes de 9:00 a 18:00 hs</span>
+                <a href="#"><i aria-label="WhatsApp" class="fa-brands fa-whatsapp"></i> +54 9 11 1234-5678</a>
+                <a href="#"><i aria-label="Correo electrónico" class="fa-solid fa-envelope"></i> ventas@tpimportaciones.com</a>
+                <span><i aria-label="Horario de atención" class="fa-solid fa-clock"></i> Lunes a Viernes de 9:00 a 18:00 hs</span>
                 
                 <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d595.2713309746113!2d-68.060493782104!3d-38.95492772909662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1797520192623!5m2!1ses!2sar" 
                     style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
 
-            <!-- Columna Derecha: Formulario -->
+            <!-- Columna Derecha: Formulario (6 campos + 2 botones) -->
             <form action="#" method="POST" class="contacto-form">
+                <!-- 1. Texto -->
                 <div class="form-grupo">
                     <label for="nombre">Nombre completo</label>
                     <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
                 </div>
 
+                <!-- 2. Email y 3. Teléfono -->
                 <div class="form-fila">
                     <div class="form-grupo">
                         <label for="email">Correo electrónico</label>
@@ -61,10 +61,11 @@
 
                     <div class="form-grupo">
                         <label for="telefono">Teléfono / WhatsApp</label>
-                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 2345 6789">
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 2345 6789" required>
                     </div>
                 </div>
 
+                <!-- 4. Select (mínimo 3 opciones) -->
                 <div class="form-grupo">
                     <label for="asunto">Motivo de consulta</label>
                     <select id="asunto" name="asunto">
@@ -75,12 +76,33 @@
                     </select>
                 </div>
 
+                <!-- 5. Selección única (Radio) -->
                 <div class="form-grupo">
-                    <label for="mensaje">Mensaje</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí acá tu consulta..." required></textarea>
+                    <label>Preferencia de respuesta:</label>
+                    <div class="form-opciones">
+                        <label class="opcion-radio">
+                            <input type="radio" name="preferencia" value="whatsapp" checked> WhatsApp
+                        </label>
+                        <label class="opcion-radio">
+                            <input type="radio" name="preferencia" value="email"> Correo electrónico
+                        </label>
+                        <label class="opcion-radio">
+                            <input type="radio" name="preferencia" value="llamada"> Llamada telefónica
+                        </label>
+                    </div>
                 </div>
 
-                <button type="submit" class="button-primary">Enviar Mensaje</button>
+                <!-- 6. Textarea -->
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí acá tu consulta..." required></textarea>
+                </div>
+
+                <!-- Botones Submit y Reset -->
+                <div class="form-botones">
+                    <button type="submit" class="button-primary">Enviar Mensaje</button>
+                    <button type="reset" class="button-secondary">Limpiar</button>
+                </div>
             </form>
         </div>
     </main>
