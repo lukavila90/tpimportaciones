@@ -1,6 +1,4 @@
-/* =========================================
-   SECCIÓN GALERÍA (Bento Grid)
-   ========================================= */
+
 .galeria-seccion {
   padding: 4rem 8%;
   color: var(--color-text, #FFFFFF);
@@ -21,7 +19,6 @@
   font-size: 1.1rem;
 }
 
-/* Grilla Mosaico de 4 columnas */
 .galeria-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -31,7 +28,6 @@
   margin: 0 auto;
 }
 
-/* Tarjeta individual */
 .galeria-item {
   position: relative;
   margin: 0;

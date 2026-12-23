@@ -16,7 +16,24 @@
     align-items:center;
     top: 25vh;
 }
-.hero-contenido p{
-    max-width: 50vh;
+.hero-contenido h1{
     text-align: center;
+    font-size: 3rem;
+}
+
+.hero-contenido p{
+    max-width: 450px;
+    text-align: center;
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+.hero-botones{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+    font-size: 1rem;
 }

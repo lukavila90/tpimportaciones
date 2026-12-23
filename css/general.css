@@ -13,7 +13,7 @@
     --color-text-muted: #E2ECF8;  /* Azul Hielo: subtítulos o texto secundario */
 
   /*Google Fonts*/
-    --font-heading: 'Exo 2', sans-serif;
+   --font-heading: 'Exo 2', sans-serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
 
   max-width: auto;
@@ -201,4 +201,16 @@ body{
     min-height: 100vh;
 }
 
+/* =========================================
+   RESPONSIVE (Tablets y Celulares)
+   ========================================= */
+   
+@media (max-width: 850px){
+    .navbar{
+        flex-direction: column;
+    }
 
+    body{
+        min-height: 50vh;
+    }
+}

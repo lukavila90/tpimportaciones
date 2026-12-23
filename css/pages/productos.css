@@ -32,8 +32,10 @@
 }
 
 .producto-card:hover {
-    transform: translateY(-6px);
     border-color: #00D2FF;
+    transform: scale(1.01);
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.25);
+
 }
 
 .producto-img-box {
@@ -42,6 +44,7 @@
     background-color: #FFFFFF;
     padding: 0.75rem;
     overflow: hidden;
+
 }
 
 .producto-img-box img{
