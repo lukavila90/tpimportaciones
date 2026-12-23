@@ -78,6 +78,12 @@
 
 }
 
+.form-grupo input:hover,
+.form-grupo select:hover,
+.form-grupo textarea:hover {
+    border-color: var(--color-accent);
+}
+
 .form-grupo input::placeholder,
 .form-grupo textarea::placeholder {
     color: rgba(226, 236, 248, 0.45);
@@ -99,5 +105,12 @@
 @media (max-width: 850px){
     .contacto-contenedor{
         grid-template-columns: 1fr;
+    }
+    .contacto-info{
+        border-right: none;
+        border-bottom: 3px solid rgba(226, 236, 248, 0.1);
+    }
+    .contacto-info iframe{
+        margin-bottom: 2rem;
     }
 }

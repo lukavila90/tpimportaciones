@@ -13,6 +13,8 @@
     --color-text-muted: #E2ECF8;  /* Azul Hielo: subtítulos o texto secundario */
 
   /*Google Fonts*/
+    --font-heading: 'Exo 2', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
 
   max-width: auto;
 }
@@ -35,6 +37,9 @@ body {
   flex-direction: column;
 }
 
+h1,h2,h3{
+    font-family: var(--font-heading);
+}
 /* button-cta */
 .button{
     display: inline-block;
