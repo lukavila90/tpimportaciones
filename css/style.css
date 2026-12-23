@@ -1,5 +1,5 @@
 @import url(general.css);
-@import url(/css/pages/index.css);
-@import url(/css/pages/productos.css);
-@import url(/css/pages/contacto.css);
-@import url(/css/pages/galeria.css);
+@import url(./pages/index.css);
+@import url(./pages/productos.css);
+@import url(./pages/contacto.css);
+@import url(./pages/galeria.css);
