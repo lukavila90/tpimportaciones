@@ -1,3 +1,8 @@
+/* ==========================================================================
+   SECCIÓN HERO (PORTADA INICIAL)
+   Imagen de fondo a pantalla completa (mínimo 80vh) con portada centrada.
+   ========================================================================== */
+   
 .hero{
     width: 100%;
     min-height: 80vh;

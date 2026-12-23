@@ -1,4 +1,9 @@
-.productos-seccion {
+/* ==========================================================================
+   SECCIÓN PRODUCTOS
+   Distribución de tarjetas en 4 columnas.
+========================================================================== */
+
+   .productos-seccion {
     padding: 4rem 8%;
 }
 

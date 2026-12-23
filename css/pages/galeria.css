@@ -1,3 +1,8 @@
+/* ==========================================================================
+  SECCIÓN GALERÍA
+  Encabezado y contenedor general de la muestra visual.
+========================================================================== */
+
 .galeria-seccion {
     padding: 4rem 8%;
     color: var(--color-text, #FFFFFF);
